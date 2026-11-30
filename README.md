@@ -1,21 +1,23 @@
-## Привет, я Дмитрий Гнесный
+## Hi, I'm Dmitrii Gnesnyi 👋
 
-Android-разработчик, **5 лет** опыта · GMT+4 · удалённо / гибрид
+Android developer · **5 years** · Kotlin, Jetpack Compose, KMP · GMT+4 · remote / hybrid
 
-Могу быть полезен в следующих ролях:
+I build Android apps — and tools that make AI coding agents work better.
 
-- **Android-разработчик** (Kotlin, Jetpack Compose, KMP): [смотри резюме и профиль](https://www.linkedin.com/in/dmitrii-gnesnyi/)
-- **Тестирование и CI/CD для мобильных приложений**: автотесты на UIAutomator и Appium, пайплайны в GitLab CI
-- **Миграции и ускорение приложений**: XML → Compose, MVP → MVI, Service Locator → Dagger 2, профилирование запуска
+### 🩻 [Context X-ray](https://github.com/GnesnyDmitry/context-xray)
 
-### Чего добился
+See what Claude Code reads in your Obsidian vault — and what its memory is missing. A live graph of every session, a replay of how its context grew, and `/xray` to find what to fix.
 
-- Ускорил холодный запуск приложения на **80%**
-- Сократил время код-ревью на **40%** (статический анализ Detekt)
-- Разрабатываю KMP SDK мониторинга здоровья для телемедицины: один код для Android и iOS
+<a href="https://github.com/GnesnyDmitry/context-xray"><img src="https://raw.githubusercontent.com/GnesnyDmitry/context-xray/main/docs/replay.gif" width="640" alt="Context X-ray: a Claude Code session's context growing"></a>
 
-Код коммерческих проектов закрыт по договору с работодателями.
+### What I do
 
-### Связаться
+- **Android development** — Kotlin, Jetpack Compose, Kotlin Multiplatform
+- **Mobile testing and CI/CD** — UI tests with UIAutomator and Appium, GitLab CI pipelines
+- **Migrations and performance** — XML → Compose, MVP → MVI, Service Locator → Dagger 2, startup profiling
 
-[LinkedIn](https://www.linkedin.com/in/dmitrii-gnesnyi/) · [Telegram](https://t.me/DmitriiMoon) · [Почта](mailto:gnesnydmitry@gmail.com?subject=%D0%92%D0%B0%D0%BA%D0%B0%D0%BD%D1%81%D0%B8%D1%8F%20Android-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA)
+Commercial code is private under my employers' agreements.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/dmitrii-gnesnyi/) · [Telegram](https://t.me/DmitriiMoon) · [Email](mailto:gnesnydmitry@gmail.com?subject=Android%20developer%20role)
