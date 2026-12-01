@@ -1,8 +1,26 @@
 ## Hi, I'm Dmitrii Gnesnyi 👋
 
-Android developer · **5 years** · Kotlin, Jetpack Compose, KMP · GMT+4 · remote / hybrid
+Android developer · **5+ years** · Kotlin, Jetpack Compose, Kotlin Multiplatform · GMT+4
 
 I build Android apps — and tools that make AI coding agents work better.
+
+## 📱 Android projects
+
+### ✈️ [TripSplit](https://github.com/GnesnyDmitry/tripsplit)
+
+Split shared trip expenses with friends: offline-first, multi-currency with live exchange rates, and a settle-up plan with the fewest transfers. Kotlin Multiplatform core, Compose Multiplatform UI, MVI, Koin, Ktor, SQLDelight, 11 modules, Roborazzi screenshot tests, CI.
+
+<a href="https://github.com/GnesnyDmitry/tripsplit"><img src="https://raw.githubusercontent.com/GnesnyDmitry/tripsplit/main/docs/screenshots/1_trips.png" width="200" alt="TripSplit trips"></a> <a href="https://github.com/GnesnyDmitry/tripsplit"><img src="https://raw.githubusercontent.com/GnesnyDmitry/tripsplit/main/docs/screenshots/2_trip_detail.png" width="200" alt="TripSplit trip detail"></a> <a href="https://github.com/GnesnyDmitry/tripsplit"><img src="https://raw.githubusercontent.com/GnesnyDmitry/tripsplit/main/docs/screenshots/4_settle_up.png" width="200" alt="TripSplit settle up"></a> <a href="https://github.com/GnesnyDmitry/tripsplit"><img src="https://raw.githubusercontent.com/GnesnyDmitry/tripsplit/main/docs/screenshots/6_trip_detail_dark.png" width="200" alt="TripSplit dark theme"></a>
+
+### 🎧 [Tunelist](https://github.com/GnesnyDmitry/tunelist)
+
+Music app: iTunes search, a player that takes its colors from the album art, favorites and playlists in Room, foreground playback service. Kotlin, Jetpack Compose, Coroutines/Flow, Koin, Clean Architecture, CI.
+
+<a href="https://github.com/GnesnyDmitry/tunelist"><img src="https://raw.githubusercontent.com/GnesnyDmitry/tunelist/main/docs/search.png" width="200" alt="Tunelist search"></a> <a href="https://github.com/GnesnyDmitry/tunelist"><img src="https://raw.githubusercontent.com/GnesnyDmitry/tunelist/main/docs/player.png" width="200" alt="Tunelist player"></a> <a href="https://github.com/GnesnyDmitry/tunelist"><img src="https://raw.githubusercontent.com/GnesnyDmitry/tunelist/main/docs/library.png" width="200" alt="Tunelist library"></a> <a href="https://github.com/GnesnyDmitry/tunelist"><img src="https://raw.githubusercontent.com/GnesnyDmitry/tunelist/main/docs/player-dark.png" width="200" alt="Tunelist dark player"></a>
+
+Algorithms practice: [LeetCode in Kotlin](https://github.com/GnesnyDmitry/LeetCode).
+
+## 🤖 Tools for AI coding agents
 
 ### 🩻 [Context X-ray](https://github.com/GnesnyDmitry/context-xray)
 
