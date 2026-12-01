@@ -28,11 +28,11 @@ See what Claude Code reads in your Obsidian vault, and what its memory is missin
 
 <a href="https://github.com/GnesnyDmitry/context-xray"><img src="https://raw.githubusercontent.com/GnesnyDmitry/context-xray/main/docs/replay.gif" width="640" alt="Context X-ray: a Claude Code session's context growing"></a>
 
-### 🎓 [AI language teacher](https://dimaships.com/learn/language-teacher.html)
+### 🎓 [Personal AI language tutor](https://dimaships.com/learn/language-teacher.html)
 
-A personal teacher for any language, for the AI you already use: it remembers you, builds each lesson on the last one, talks by voice, and feeds your Anki. Your AI agent installs and tunes it. Kit + course on [dimaships.com](https://dimaships.com/learn/language-teacher.html), first two lessons free.
+A personal tutor built around you, for any language and the AI you already use: it remembers you, builds each lesson on the last one, talks by voice, and feeds your Anki. Your AI agent installs and tunes it. Kit + course on [dimaships.com](https://dimaships.com/learn/language-teacher.html), first two lessons free.
 
-<a href="https://dimaships.com/learn/language-teacher.html"><img src="https://dimaships.com/learn/img/tutor/default.jpg" width="640" alt="AI language teacher: a Spanish voice lesson with a correction in red"></a>
+<a href="https://dimaships.com/learn/language-teacher.html"><img src="https://dimaships.com/learn/img/tutor/default.jpg" width="640" alt="Personal AI language tutor: a Spanish voice lesson with a correction in red"></a>
 
 ### What I do
 
